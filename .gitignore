@@ -1,0 +1,8 @@
+# OS / editor cruft
+.DS_Store
+*.swp
+*~
+
+# Local state / logs (not part of the project)
+*.log
+state.env
